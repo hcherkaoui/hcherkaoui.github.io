@@ -11,7 +11,7 @@ ninja.data = [{
     },
   },{id: "nav-publications",
           title: "publications",
-          description: "All my publications can be found in my Google Scholar profile.",
+          description: "",
           section: "Navigation",
           handler: () => {
             window.location.href = "/publications/";
@@ -54,6 +54,9 @@ ninja.data = [{
           description: "",
           section: "News",},{id: "news-our-paper-do-heavy-tails-help-diffusion-on-the-subtle-trade-off-between-initialization-and-training-was-accepted-as-a-poster-in-the-neurips-2026",
           title: 'Our paper Do Heavy Tails Help Diffusion? On the Subtle Trade-off Between Initialization...',
+          description: "",
+          section: "News",},{id: "news-i-am-attending-neurips-2026-in-paris-and-presenting-do-heavy-tails-help-diffusion-on-thursday-december-10-at-15-00-poster-p235-i-will-also-be-discussing-our-recent-preprint-radial-tail-repair",
+          title: 'I am attending NeurIPS 2026 in Paris and presenting Do Heavy Tails Help...',
           description: "",
           section: "News",},{
         id: 'social-bluesky',
