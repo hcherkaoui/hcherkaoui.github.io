@@ -2,7 +2,6 @@
 layout: page
 permalink: /publications/
 title: publications
-description: All my publications can be found in my Google Scholar profile.
 nav: true
 nav_order: 2
 ---
