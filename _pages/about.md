@@ -26,20 +26,6 @@ papers:
   limit: 6 # leave blank to include all entries in `_data/paper_submissions.yml`
 ---
 
-<div class="alert alert-info" role="alert" markdown="1">
-**NeurIPS 2026 — Paris**
-
-I will present our work [Do Heavy Tails Help Diffusion?](https://arxiv.org/abs/2605.13175) on Thursday, December 10, from 15:00 to 17:00 CET.
-
-**Poster #P235 — Paris Poster Session 4, Palais des Congrès.**
-
-I will also be happy to discuss our recent preprint [Radial Tail Repair](https://arxiv.org/abs/2610.16851) and potential collaborations on generative modeling.
-
-[Paper](https://arxiv.org/abs/2605.13175) ·
-[Poster](/assets/pdf/neurips2026_poster.pdf) ·
-[Code](https://github.com/Diffusion-Research-Lab/0_neurips_2026_heavy_tail_dynamics)
-</div>
-
 I develop methods to understand and improve the distributional coverage of generative models, particularly diffusion, flow matching, and emerging one-step generative approaches. My research focuses on recovering missing modes, improving sample diversity, and generating rare and extreme events.
 
 I am a postdoctoral researcher at <a href="https://www.telecom-sudparis.eu/">Télécom SudParis</a>, where I work with <a href="https://sites.google.com/view/helene-halconruy-math/home">Prof. Hélène Halconruy</a>. My work combines mathematical analysis, methodological developments, and empirical investigations.
